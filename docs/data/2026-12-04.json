@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T02:37+05:30",
+ "generated": "2026-12-04T16:16+05:30",
  "sections": [
   {
    "title": "Bullion & Crude",
@@ -12,34 +12,34 @@
       {
        "id": "ibjaGold",
        "name": "India Gold 24K",
-       "unit": "₹ / 10 g · IBJA · 2 Dec PM",
+       "unit": "₹ / 10 g · IBJA · 3 Dec PM",
        "cur": "₹",
        "dp": 0,
        "cls": "hero gold",
        "loc": "en-IN",
-       "price": 124933.0,
-       "prev": 125271.0,
+       "price": 127695.0,
+       "prev": 124933.0,
        "source": "IBJA · ibjarates.com",
        "rank": 0,
        "note": null,
        "href": "https://ibjarates.com/",
-       "asof": "2026-12-02"
+       "asof": "2026-12-03"
       },
       {
        "id": "ibjaSilver",
        "name": "India Silver 999",
-       "unit": "₹ / kg · IBJA · 2 Dec PM",
+       "unit": "₹ / kg · IBJA · 3 Dec PM",
        "cur": "₹",
        "dp": 0,
        "cls": "hero silver",
        "loc": "en-IN",
-       "price": 152062.0,
-       "prev": 153350.0,
+       "price": 159509.0,
+       "prev": 152062.0,
        "source": "IBJA · ibjarates.com",
        "rank": 0,
        "note": null,
        "href": "https://ibjarates.com/",
-       "asof": "2026-12-02"
+       "asof": "2026-12-03"
       },
       {
        "id": "lbmaGold",
@@ -60,18 +60,18 @@
       {
        "id": "lbmaSilver",
        "name": "Silver · COMEX",
-       "unit": "US$ / oz · futures · 3 Dec",
+       "unit": "US$ / oz · futures · 4 Dec",
        "cur": "$",
        "dp": 2,
        "cls": "silver",
        "loc": "en-US",
-       "price": 46.24,
-       "prev": 44.23699951171875,
+       "price": 43.56,
+       "prev": 45.92599868774414,
        "source": "COMEX futures · Yahoo",
        "rank": 1,
        "note": null,
        "href": "https://finance.yahoo.com/quote/SI%3DF",
-       "asof": "2026-12-03"
+       "asof": "2026-12-04"
       },
       {
        "id": "gsr",
@@ -81,8 +81,8 @@
        "dp": 2,
        "cls": "",
        "loc": "en-US",
-       "price": 80.40549307958477,
-       "prev": 82.0738305055748,
+       "price": 85.35238751147841,
+       "prev": 79.05543926623183,
        "source": "Derived · LBMA fix via Westmetall / COMEX futures · Yahoo",
        "rank": 1,
        "note": null,
@@ -92,18 +92,18 @@
       {
        "id": "brent",
        "name": "Crude Oil · Brent",
-       "unit": "US$ / bbl · 3 Dec",
+       "unit": "US$ / bbl · 4 Dec",
        "cur": "$",
        "dp": 2,
        "cls": "",
        "loc": "en-US",
-       "price": 92.8,
-       "prev": 95.33,
-       "source": "CNBC",
-       "rank": 1,
-       "note": "Yahoo Finance disagreed",
-       "href": "https://www.cnbc.com/quotes/%40LCO.1",
-       "asof": "2026-12-03"
+       "price": 90.65,
+       "prev": 92.94000244140625,
+       "source": "Yahoo Finance",
+       "rank": 0,
+       "note": null,
+       "href": "https://finance.yahoo.com/quote/BZ%3DF",
+       "asof": "2026-12-04"
       }
      ]
     }
@@ -120,34 +120,34 @@
       {
        "id": "usdinr",
        "name": "USD / INR",
-       "unit": "₹ per US$ · 3 Dec",
+       "unit": "₹ per US$ · 4 Dec",
        "cur": "₹",
        "dp": 2,
        "cls": "",
        "loc": "en-US",
-       "price": 92.874,
-       "prev": 92.52519989013672,
+       "price": 92.97,
+       "prev": 92.98590087890625,
        "source": "Yahoo Finance",
        "rank": 0,
        "note": null,
        "href": "https://finance.yahoo.com/quote/INR%3DX",
-       "asof": "2026-12-03"
+       "asof": "2026-12-04"
       },
       {
        "id": "dxy",
        "name": "US Dollar Index",
-       "unit": "DXY · 3 Dec",
+       "unit": "DXY · 4 Dec",
        "cur": "",
        "dp": 2,
        "cls": "",
        "loc": "en-US",
-       "price": 105.076,
-       "prev": 104.83999633789062,
+       "price": 105.23,
+       "prev": 105.04000091552734,
        "source": "Yahoo Finance",
        "rank": 0,
        "note": null,
        "href": "https://finance.yahoo.com/quote/DX-Y.NYB",
-       "asof": "2026-12-03"
+       "asof": "2026-12-04"
       }
      ]
     }
@@ -164,34 +164,34 @@
       {
        "id": "copper",
        "name": "Copper",
-       "unit": "US$ / t · 2 Dec",
+       "unit": "US$ / t · 3 Dec",
        "cur": "$",
        "dp": 0,
        "cls": "",
        "loc": "en-US",
-       "price": 12296.5,
-       "prev": 12292.0,
+       "price": 12276.5,
+       "prev": 12296.5,
        "source": "LME via Westmetall",
        "rank": 0,
        "note": null,
        "href": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash",
-       "asof": "2026-12-02"
+       "asof": "2026-12-03"
       },
       {
        "id": "zinc",
        "name": "Zinc",
-       "unit": "US$ / t · 2 Dec",
+       "unit": "US$ / t · 3 Dec",
        "cur": "$",
        "dp": 0,
        "cls": "",
        "loc": "en-US",
-       "price": 3711.0,
-       "prev": 3707.0,
+       "price": 3525.5,
+       "prev": 3711.0,
        "source": "LME via Westmetall",
        "rank": 0,
        "note": null,
        "href": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Zn_cash",
-       "asof": "2026-12-02"
+       "asof": "2026-12-03"
       }
      ]
     }
@@ -213,8 +213,8 @@
        "dp": 0,
        "cls": "",
        "loc": "en-US",
-       "price": 52245.0,
-       "prev": 59381.38922889949,
+       "price": 51510.0,
+       "prev": 52824.6652964245,
        "source": "CoinGecko",
        "rank": 0,
        "note": null,
@@ -229,8 +229,8 @@
        "dp": 0,
        "cls": "",
        "loc": "en-US",
-       "price": 1612.48,
-       "prev": 1666.3306767866989,
+       "price": 1573.47,
+       "prev": 1524.354691513372,
        "source": "CoinGecko",
        "rank": 0,
        "note": null,
@@ -252,34 +252,34 @@
       {
        "id": "nifty",
        "name": "NIFTY 50",
-       "unit": "NSE · 3 Dec",
+       "unit": "NSE · 4 Dec",
        "cur": "",
        "dp": 2,
        "cls": "",
        "loc": "en-IN",
-       "price": 25648.5,
-       "prev": 25670.0,
+       "price": 25698.9,
+       "prev": 25648.5,
        "source": "Yahoo Finance",
        "rank": 0,
        "note": null,
        "href": "https://finance.yahoo.com/quote/%5ENSEI",
-       "asof": "2026-12-03"
+       "asof": "2026-12-04"
       },
       {
        "id": "sensex",
        "name": "SENSEX",
-       "unit": "BSE · 3 Dec",
+       "unit": "BSE · 4 Dec",
        "cur": "",
        "dp": 2,
        "cls": "",
        "loc": "en-IN",
-       "price": 83367.37,
-       "prev": 83630.6875,
+       "price": 83796.94,
+       "prev": 83367.3671875,
        "source": "Yahoo Finance",
        "rank": 0,
        "note": null,
        "href": "https://finance.yahoo.com/quote/%5EBSESN",
-       "asof": "2026-12-03"
+       "asof": "2026-12-04"
       }
      ]
     }
@@ -334,50 +334,50 @@
       {
        "id": "n225",
        "name": "Nikkei 225",
-       "unit": "Japan · 3 Dec",
+       "unit": "Japan · 4 Dec",
        "cur": "",
        "dp": 2,
        "cls": "",
        "loc": "en-US",
-       "price": 61609.9,
-       "prev": 60632.73046875,
+       "price": 59944.73,
+       "prev": 61609.8984375,
        "source": "Yahoo Finance",
        "rank": 0,
        "note": null,
        "href": "https://finance.yahoo.com/quote/%5EN225",
-       "asof": "2026-12-03"
+       "asof": "2026-12-04"
       },
       {
        "id": "hsi",
        "name": "Hang Seng",
-       "unit": "Hong Kong · 3 Dec",
+       "unit": "Hong Kong · 4 Dec",
        "cur": "",
        "dp": 2,
        "cls": "",
        "loc": "en-US",
-       "price": 22536.62,
-       "prev": 22663.349609375,
+       "price": 22272.52,
+       "prev": 22536.619140625,
        "source": "Yahoo Finance",
        "rank": 0,
        "note": null,
        "href": "https://finance.yahoo.com/quote/%5EHSI",
-       "asof": "2026-12-03"
+       "asof": "2026-12-04"
       },
       {
        "id": "kospi",
        "name": "KOSPI",
-       "unit": "South Korea · 3 Dec",
+       "unit": "South Korea · 4 Dec",
        "cur": "",
        "dp": 2,
        "cls": "",
        "loc": "en-US",
-       "price": 5518.27,
-       "prev": 5348.85986328125,
+       "price": 5241.55,
+       "prev": 5518.27001953125,
        "source": "Yahoo Finance",
        "rank": 0,
        "note": null,
        "href": "https://finance.yahoo.com/quote/%5EKS11",
-       "asof": "2026-12-03"
+       "asof": "2026-12-04"
       },
       {
        "id": "csi300",
